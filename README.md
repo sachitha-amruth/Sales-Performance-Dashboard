@@ -44,7 +44,7 @@ Data Analyst Portfolio Project
 ## Dashboard Preview
 
 ### Page 1 – Sales Performance Overview
-![Page 1](Dashboard_Page1.png)
+![Page 1](Dashboard_Page1.png.png)
 
 ### Page 2 – Profitability & Growth
-![Page 2](Dashboard_Page2.png)
+![Page 2](Dashboard_Page2.png.png)
